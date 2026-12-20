@@ -1,2 +1,8 @@
-# zr-rclone-legal
-Public homepage, privacy policy, and terms for zr-rclone
+# zr-rclone
+
+zr-rclone 的公开主页。此仓库提供应用简介、隐私权政策和服务条款。
+
+- [隐私权政策](privacy.md)
+- [服务条款](terms.md)
+
+> 当前提供的信息为：应用不收集用户个人信息。托管平台仍可能依据其自身政策处理技术访问日志。请在应用实际行为或数据处理方式发生变化时及时更新相关政策。
